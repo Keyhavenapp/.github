@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- A K made of a text cursor and a prompt. The same shape as src/lib/Mark.svelte. -->
+  <rect x="80" y="80" width="864" height="864" rx="190" fill="#161D33" />
+  <g transform="translate(145.500 128) scale(12)">
+    <path fill="#E8ECF7" d="M8 6h15v52H8z" />
+    <path fill="#5FE0B0" d="M42 6h17L41 32l18 26H42L25 32z" />
+  </g>
+</svg>
